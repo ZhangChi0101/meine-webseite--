@@ -1,0 +1,142 @@
+::before,
+::after {
+    box-sizing: border-box;
+}
+
+div {
+    width: 300px;
+    padding: 20px;
+    margin: 0;
+}
+
+body{
+    display:grid;
+    "myhead myhead" 4em
+    "mymenu mymenu" 1fr
+    "myfoot myfoot" 4em
+    /8em 1fr;
+}
+header{grid-area: myhead;
+   
+}
+
+nav{grid-area: mymenu;
+   
+}
+main{grid-area: mymain;
+    
+}
+footer{grid-area: myfoot;
+   
+}
+
+
+
+body {
+    font-family:  sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #dfe6d5;
+}
+
+h1 {
+    color: #333333;
+    text-align: center;
+    margin-top: 20px;
+}
+
+p {
+    color: #065ca1;
+    text-align: center;
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+a {
+    color: #333333;
+    text-decoration: none;
+}
+
+.highlight {
+    color: #ff0000;
+    font-weight: bold;
+}
+
+.gross {
+    font-size: 2rem;
+}
+
+#haupttitel {
+    font-size: 3rem;
+    text-align: center;
+    margin-top: 50px;
+    color: #35ef0c;
+}
+
+h1,
+h2,
+h3 {
+    color: #d62f96;
+    text-align: center;
+    margin-top: 20px;
+    font-family: Georgia, sans-serif;
+}
+
+nav a {
+    color: #d69c2f;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.menu li {
+    display: inline-block;
+    margin-right: 20px;
+    padding: 0.5rem;
+}
+
+p.intro {
+    font-size: 1.2rem;
+    text-align: center;
+    margin-top: 20px;
+    color: #f80909;
+    font-weight: bold;
+}
+a.aktiv {
+    color: #e47c05;
+    font-weight: bold;
+}
+
+figure {    
+    text-align: center;
+    margin: 20px 0;
+}
+fieldset {
+    border: 1px solid #191a16;
+    padding: 10px;
+    margin: 20px 0;
+    text-align: center;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between; /* Logo links, Links rechts */
+    align-items: center; /* vertikal zentriert */
+    padding: 1rem 2rem;
+    background-color: #0b0bee;
+}
+.logo {
+    color: #fff;
+    text-decoration: none; /* keine Unterstreichung für das Logo */
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+.nav-links {
+    display: flex; /* Links nebeneinander */
+    list-style: none; /* keine Aufzählungszeichen */:w
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+}
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+}

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zhu Yanchao – Webentwicklerin in Ausbildung | Portfolio</title>
+    <meta name="description" content="Portfolio von Zhu Yanchao, angehender Webentwicklerin. Einblicke in Fähigkeiten in HTML und CSS sowie Kontaktmöglichkeiten für Anfragen." />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Zhu Yanchao – Webentwicklerin in Ausbildung" />
+    <meta property="og:description" content="Portfolio von Zhu Yanchao, angehender Webentwicklerin. Fähigkeiten, Werdegang und Kontakt." />
+    <meta property="og:image" content="bilder/ZhuYanchao.jpg" />
+    <meta property="og:url" content="https://ZhangChi0101.github.io/meine_webseite/" />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" 
+    rel="stylesheet"
+     integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+      crossorigin="anonymous">
+</head>
+
+<body>
+    <!-- Kopfbereich mit Navigation -->
+    <header class="container my-4">
+      <h1 class="text-center">Zhu Yanchao 朱燕超</h1>
+      <p class="text-center">Webentwicklerin in Ausbildung</p>
+
+      <nav class="navbar navbar-expand-md navbar-dark bg-dark rounded" aria-label="Hauptnavigation">
+        <div class="container">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav align-items-center">
+              <li class="nav-item"><a class="nav-link" href="#ueber-mich">Über mich</a></li>
+              <li class="nav-item"><a class="nav-link" href="#faehigkeiten">Fähigkeiten</a></li>
+              <li class="nav-item"><a class="nav-link" href="#kontakt">Kontakt</a></li>
+            </ul>
+          </div>
+        </div> 
+      </nav>
+    </header>
+
+    <div class="content">
+      <main class="container">
+        
+        <!-- Abschnitt: Über mich -->
+        <section id="ueber-mich" aria-labelledby="h-ueber-mich" class="my-5">
+          <h2 id="h-ueber-mich">Über mich</h2>
+
+          <figure class="my-3">
+            <img src="bilder/ZhuYanchao.jpg" alt="Portraitfoto von Zhu Yanchao, lächelnd vor neutralem Hintergrund" width="200" class="img-thumbnail" />
+            <figcaption class="text-muted mt-1">Lächeln vor neutralem Hintergrund</figcaption>
+          </figure>
+
+          <p>
+            Ich beschäftige mich seit einigen Monaten intensiv mit Webentwicklung
+            und arbeite gerade an meinem ersten eigenen Portfolio. Hier ein paar
+            Dinge, die mich ausmachen.
+          </p>
+          
+          <div class="karten-container my-4">
+            <h3>Meine Interessen</h3>
+            <ul>
+              <li>HTML &amp; CSS</li>
+              <li>Kultur</li>
+              <li>Wandern</li>
+              <li>Nachhaltige Ernährung</li>
+              <li>Podcasts über Technik</li>
+            </ul>
+
+            <h3>Meine Top 3 Skills</h3>
+            <ol>
+              <li>Strukturiertes, semantisches HTML</li>
+              <li>Sorgfältige, verständliche Texte</li>
+              <li>Teamarbeit und Feedback annehmen</li>
+            </ol>
+          </div>
+
+          <p>
+            Mehr über die Grundlagen, die ich gerade lerne, findest du z. B. auf
+            <a href="https://developer.mozilla.org/de/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN Web Docs</a>.
+          </p>    
+        </section> 
+
+        <!-- Abschnitt: Fähigkeiten (Tabelle) -->
+        <section id="faehigkeiten" aria-labelledby="h-faehigkeiten" class="my-5">
+          <h2 id="h-faehigkeiten">Fähigkeiten-Übersicht</h2>
+
+          <div class="table-responsive">
+            <table class="table table-striped table-hover mt-3">
+              <caption>Meine Fähigkeiten mit Kenntnisstand und Lernbeginn</caption>
+              <thead class="table-dark">
+                <tr>
+                  <th scope="col">Bereich</th>
+                  <th scope="col">Kenntnisstand</th>
+                  <th scope="col">Seit</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">HTML</th>
+                  <td>Fortgeschritten</td>
+                  <td>3 Monate</td>
+                </tr>
+                <tr>
+                  <th scope="row">CSS</th>
+                  <td>Einsteiger</td>
+                  <td>1 Woche</td>
+                </tr> 
+                <tr>
+                  <th scope="row">Barrierefreiheit</th>
+                  <td>Grundlagen</td>
+                  <td>2 Wochen</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Abschnitt: Kontaktformular -->
+        <section id="kontakt" aria-labelledby="h-kontakt" class="my-5">
+          <h2 id="h-kontakt">Kontakt</h2>
+
+          <p>
+            Schreib mir gerne direkt über
+            <a href="mailto:zhu.yanchao@example.com">zhu.yanchao@example.com</a>
+            oder nutze das folgende Formular.
+          </p>
+
+          <form action="https://httpbin.org/post" method="post" aria-label="Kontaktformular" class="mt-4">
+            <div class="mb-3">
+              <label for="name" class="form-label">Name*</label>
+              <input type="text" id="name" name="name" class="form-control" required />
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label">E-Mail*</label>
+              <input type="email" id="email" name="email" class="form-control" required />
+            </div>
+
+            <div class="mb-3">
+              <label for="telefon" class="form-label">Telefon</label>
+              <input type="tel" id="telefon" name="telefon" class="form-control" />
+            </div>
+
+            <div class="mb-3">
+              <label for="betreff" class="form-label">Betreff*</label>
+              <input type="text" id="betreff" name="betreff" class="form-control" required />
+            </div>
+
+            <div class="mb-3">
+              <label for="nachricht" class="form-label">Nachricht*</label>
+              <textarea id="nachricht" name="nachricht" rows="6" class="form-control" placeholder="Deine Nachricht..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Absenden</button>
+          </form>
+        </section>
+      </main>
+    </div>  
+
+    <footer class="container text-center py-4 border-top">
+        <p class="text-muted">&copy; 2026 Zhu Yanchao</p>
+    </footer>
+    
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+  </body>
+</html>
+
